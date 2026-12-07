@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Erick Wilker — Desenvolvedor de Software Júnior, Back-End, Python, Java e JavaScript. Buscando primeira oportunidade remota.">
+  <title>Erick Wilker — Desenvolvedor de Software Júnior</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Cabeçalho / navegação -->
+  <header class="header">
+    <nav class="nav container">
+      <a class="logo" href="#inicio">Erick<span>Wilker</span></a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#sobre">Sobre</a></li>
+        <li><a href="#tecnologias">Tecnologias</a></li>
+        <li><a href="#projetos">Projetos</a></li>
+        <li><a href="#contato">Contato</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero container" id="inicio">
+    <p class="hero-ola">Olá, eu sou</p>
+    <h1>Erick Wilker</h1>
+    <h2>Desenvolvedor de Software Júnior <span class="destaque">|</span> Back-End <span class="destaque">|</span> Desenvolvimento com IA</h2>
+    <p class="hero-texto">
+      Formado em Análise e Desenvolvimento de Sistemas, com estágio em desenvolvimento
+      back-end e projetos práticos em Python, Java e JavaScript. Estou em busca da minha
+      primeira oportunidade efetiva como desenvolvedor, em modelo <strong>remoto</strong>.
+    </p>
+    <div class="hero-botoes">
+      <a class="btn btn-primario" href="#projetos">Ver projetos</a>
+      <a class="btn btn-secundario" href="https://github.com/ErickWilker" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn btn-secundario" href="https://www.linkedin.com/in/erick-wilker-6716731bb" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <p class="hero-local">📍 Uberaba/MG — disponível para trabalho remoto em todo o Brasil</p>
+  </section>
+
+  <!-- Sobre -->
+  <section class="secao container" id="sobre">
+    <h3 class="secao-titulo">Sobre mim</h3>
+    <p>
+      Sou formado em <strong>Análise e Desenvolvimento de Sistemas pela Uniube (2025)</strong> e tenho
+      curso técnico em Informática. No estágio de desenvolvimento back-end na
+      <strong>Transportes São Geraldo</strong>, trabalhei com manutenção de APIs, integração com
+      bancos de dados, correção de bugs e testes.
+    </p>
+    <p>
+      Antes e durante a formação, atuei em logística e infraestrutura de TI — essa vivência me deu
+      um diferencial que levo para o desenvolvimento: conheço os problemas reais das operações
+      (estoque, pedidos, frota, prazos) e gosto de resolvê-los com código, como mostram meus
+      projetos de automação e a API de gestão de estoque e pedidos.
+    </p>
+    <p>
+      Desenvolvo com apoio de <strong>Inteligência Artificial</strong>, usando ferramentas de IA no
+      fluxo de desenvolvimento para acelerar a escrita e a revisão de código, testes e automação,
+      sempre validando cada resultado. Agora busco minha primeira oportunidade efetiva como
+      desenvolvedor júnior, de preferência remota.
+    </p>
+  </section>
+
+  <!-- Tecnologias -->
+  <section class="secao container" id="tecnologias">
+    <h3 class="secao-titulo">Tecnologias</h3>
+    <ul class="tech-lista">
+      <li>Python</li>
+      <li>Java</li>
+      <li>JavaScript</li>
+      <li>Flutter</li>
+      <li>Firebase</li>
+      <li>Git / GitHub</li>
+      <li>APIs REST</li>
+      <li>SQL</li>
+      <li>FastAPI</li>
+      <li>HTML / CSS</li>
+      <li>Excel / Power BI</li>
+      <li>Desenvolvimento com IA</li>
+    </ul>
+  </section>
+
+  <!-- Projetos -->
+  <section class="secao container" id="projetos">
+    <h3 class="secao-titulo">Projetos</h3>
+    <div class="cards">
+
+      <article class="card">
+        <h4>API de Gestão de Estoque e Pedidos</h4>
+        <p>API REST com FastAPI e SQLite: CRUD de produtos, fornecedores e pedidos de compra, fluxo de status, estoque baixo e indicadores da operação.</p>
+        <p class="card-tech">Python · FastAPI · SQLite · Pytest</p>
+        <a href="https://github.com/ErickWilker/api-gestao-estoque-pedidos" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h4>Automação de Consulta de Frota via Excel</h4>
+        <p>Automação em Python que lê a planilha de frota e responde consultas por matrícula/frota, com o acumulado de KM do período do dia 10 ao dia 09.</p>
+        <p class="card-tech">Python · openpyxl · Automação</p>
+        <a href="https://github.com/ErickWilker/automacao-consulta-frota-excel" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h4>Gerenciador de Tarefas</h4>
+        <p>Aplicação web em React/JavaScript para criar, concluir e organizar tarefas.</p>
+        <p class="card-tech">JavaScript · React</p>
+        <a href="https://github.com/ErickWilker/gerenciador-de-tarefas" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h4>App Flutter com Firebase</h4>
+        <p>Aplicativo mobile em Flutter com integração ao Firebase, desenvolvido como projeto de estudos.</p>
+        <p class="card-tech">Flutter · Dart · Firebase</p>
+        <a href="https://github.com/ErickWilker/app-flutter-firebase" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+
+      <article class="card">
+        <h4>Sistema de Votos em Python</h4>
+        <p>Sistema de votação em Python: cadastro de candidatos, registro de votos e apuração com resultado.</p>
+        <p class="card-tech">Python</p>
+        <a href="https://github.com/ErickWilker/sistema-de-votos-python" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section class="secao container" id="contato">
+    <h3 class="secao-titulo">Contato</h3>
+    <p>Estou disponível para oportunidades remotas como desenvolvedor júnior. Vamos conversar?</p>
+    <ul class="contato-lista">
+      <li>✉️ <a href="mailto:erickwlemos12356@gmail.com">erickwlemos12356@gmail.com</a></li>
+      <li>💼 <a href="https://www.linkedin.com/in/erick-wilker-6716731bb" target="_blank" rel="noopener">linkedin.com/in/erick-wilker-6716731bb</a></li>
+      <li>💻 <a href="https://github.com/ErickWilker" target="_blank" rel="noopener">github.com/ErickWilker</a></li>
+      <li>📍 Uberaba/MG — disponibilidade para trabalho remoto</li>
+    </ul>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="ano"></span> Erick Wilker — Desenvolvedor de Software Júnior</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
